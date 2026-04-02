@@ -1,0 +1,11 @@
+Order ID,Order Date,Product Name,Category,Sales,Quantity,Region
+1,2024-01-05,Laptop,Technology,3000,2,East
+2,2024-01-10,Phone,Technology,1500,3,West
+3,2024-02-12,Chair,Furniture,500,5,East
+4,2024-02-18,Table,Furniture,700,2,South
+5,2024-03-02,Headphones,Technology,200,4,North
+6,2024-03-15,Laptop,Technology,3000,1,West
+7,2024-04-01,Phone,Technology,1500,2,East
+8,2024-04-12,Chair,Furniture,500,3,South
+9,2024-05-05,Table,Furniture,700,1,North
+10,2024-05-20,Headphones,Technology,200,6,West
